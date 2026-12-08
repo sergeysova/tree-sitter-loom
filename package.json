@@ -1,0 +1,26 @@
+{
+  "name": "tree-sitter-loom",
+  "version": "0.1.0",
+  "description": "Tree-sitter grammar for Loom (.loom)",
+  "keywords": [
+    "parser",
+    "tree-sitter",
+    "loom"
+  ],
+  "license": "MIT",
+  "exports": {
+    ".": "./bindings/node/index.js"
+  },
+  "tree-sitter": [
+    {
+      "scope": "source.loom",
+      "file-types": [
+        "loom"
+      ],
+      "highlights": "../zed-loom/languages/loom/highlights.scm"
+    }
+  ],
+  "devDependencies": {
+    "tree-sitter-cli": "^0.24.0"
+  }
+}
